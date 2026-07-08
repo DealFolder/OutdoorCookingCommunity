@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outdoor Cooking Community — Daily Grill &amp; BBQ Deals</title>
+<meta name="description" content="The best deals on grills, smokers, pizza ovens, griddles, rubs and premium meat — curated daily, up to 75% off.">
+<link rel="icon" type="image/png" href="assets/logo-icon.png">
+<link rel="apple-touch-icon" href="assets/logo-icon@2x.png">
+<meta property="og:title" content="Outdoor Cooking Community — Daily Grill &amp; BBQ Deals">
+<meta property="og:description" content="Up to 75% off grills, smokers, pizza ovens, griddles, rubs and premium meat — curated daily.">
+<meta property="og:image" content="assets/logo-lockup.png">
+<meta property="og:url" content="https://outdoorcookingcommunity.com">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@600;700&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#ffffff; --cream:#faf8f5; --panel:#ffffff;
+  --line:#e8e4de; --line-hi:#d8d2c8;
+  --ink:#1C1B19; --ink-soft:#514c44; --muted:#8c857a;
+  --ember:#D6602C; --ember-dk:#b04d20;
+  --gold:#B8862F;
+  --save:#2f7d46; --save-bg:#eef7ef; --save-bd:#cfe9d4;
+  --struck:#c2bcb1;
+  --nav-h:72px;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink-soft);font-family:'Inter',sans-serif;font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font-family:'Inter',sans-serif}
+
+/* ══════════ NAV ══════════ */
+.topnav{position:sticky;top:0;z-index:200;height:var(--nav-h);background:rgba(255,255,255,0.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);display:flex;align-items:center}
+.nav-inner{width:100%;max-width:1080px;margin:0 auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav-logo{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.logo-mark{width:42px;height:42px;flex-shrink:0;border-radius:50%}
+.logo-word{display:flex;flex-direction:column;line-height:1.05}
+.logo-word-top{font-size:9px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.logo-word-main{font-size:19px;font-weight:800;letter-spacing:-.01em;color:var(--ink)}
+.logo-word-main .accent{color:var(--ember)}
+
+.nav-items{display:flex;align-items:center;gap:4px}
+.nav-item{font-size:14px;font-weight:600;color:var(--ink-soft);padding:8px 14px;border-radius:6px;cursor:pointer;transition:color .12s,background .12s}
+.nav-item:hover{color:var(--ink);background:var(--cream)}
+.nav-item.active{color:var(--ember)}
+
+.nav-cta{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;background:var(--ember);color:#fff;padding:9px 18px;border-radius:6px;transition:background .12s;white-space:nowrap}
+.nav-cta:hover{background:var(--ember-dk)}
+
+/* ══════════ HERO ══════════ */
+.hero{background:var(--cream);border-bottom:1px solid var(--line);padding:56px 28px 48px;text-align:center}
+.hero-kicker{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ember);margin-bottom:16px}
+.hero-h1{font-size:clamp(28px,4.5vw,46px);font-weight:800;color:var(--ink);line-height:1.12;letter-spacing:-.025em;margin-bottom:16px;max-width:680px;margin-left:auto;margin-right:auto}
+.hero-h1 em{color:var(--ember);font-style:normal}
+.hero-sub{font-size:16px;color:var(--ink-soft);line-height:1.6;max-width:500px;margin:0 auto 30px}
+.hero-form{display:flex;align-items:center;gap:10px;max-width:440px;margin:0 auto 14px}
+.hero-form input{flex:1;background:#fff;border:1.5px solid var(--line-hi);border-radius:7px;padding:13px 16px;font-size:15px;color:var(--ink);outline:none;transition:border-color .12s}
+.hero-form input:focus{border-color:var(--ember)}
+.hero-form input::placeholder{color:var(--muted)}
+.hero-form button{background:var(--ember);color:#fff;border:none;border-radius:7px;padding:13px 22px;font-size:15px;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .12s}
+.hero-form button:hover{background:var(--ember-dk)}
+.hero-note{font-size:13px;color:var(--muted)}
+.hero-note b{color:var(--save)}
+
+/* ══════════ LAYOUT ══════════ */
+.page{max-width:1080px;margin:0 auto;padding:44px 28px 80px;display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:start}
+
+/* ══════════ EMAIL-STYLE HEADER ══════════ */
+.issue-hd{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.issue-hd-left{display:flex;flex-direction:column;gap:3px}
+.issue-label{font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ember)}
+.issue-date{font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.issue-num{font-family:'Space Mono',monospace;font-size:11px;color:var(--muted)}
+
+/* ══════════ SECTION LABEL ══════════ */
+.sec-lbl{display:flex;align-items:center;gap:9px;margin:36px 0 16px}
+.sec-lbl-txt{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}
+.sec-lbl-line{flex:1;height:1px;background:var(--line)}
+.sec-lbl:first-child{margin-top:0}
+
+/* ══════════ EDITOR'S PICK ══════════ */
+.epick{display:block;background:#fff;border:1.5px solid var(--line-hi);border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(28,26,23,0.04);transition:box-shadow .15s,border-color .15s}
+.epick:hover{box-shadow:0 4px 16px rgba(28,26,23,0.08);border-color:var(--ember)}
+.epick-img-wrap{width:100%;height:280px;background:var(--cream);display:flex;align-items:center;justify-content:center}
+.epick-img{width:100%;height:100%;object-fit:contain;padding:24px}
+.epick-body{padding:24px 26px 26px}
+.epick-badge{display:inline-flex;align-items:center;gap:5px;font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--ember);padding:4px 10px;border-radius:20px;margin-bottom:12px}
+.epick-cat{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.epick-title{font-size:21px;font-weight:800;color:var(--ink);line-height:1.28;letter-spacing:-.01em;margin-bottom:12px}
+.pricing-row{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap;margin-bottom:10px}
+.p-new{font-size:28px;font-weight:800;color:var(--ink)}
+.p-old{font-size:16px;color:var(--struck);text-decoration:line-through}
+.p-save{font-size:12px;font-weight:700;color:var(--save);background:var(--save-bg);border:1px solid var(--save-bd);padding:3px 10px;border-radius:5px}
+.epick-desc{font-size:14px;color:var(--ink-soft);line-height:1.65;margin-bottom:16px}
+.epick-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.pill{font-size:12px;color:var(--ink-soft);background:var(--cream);border:1px solid var(--line);border-radius:5px;padding:5px 11px}
+.pill .l{color:var(--muted);font-weight:600;margin-right:4px}
+.deal-cta-btn{display:block;width:100%;background:var(--ink);color:#fff;text-align:center;font-weight:700;font-size:15px;padding:14px;border-radius:7px;transition:background .12s}
+.deal-cta-btn:hover{background:var(--ember)}
+
+/* ══════════ FILTER TABS ══════════ */
+.filter-tabs{display:flex;align-items:center;gap:7px;margin-bottom:16px;flex-wrap:wrap}
+.ftab{font-size:12.5px;font-weight:600;color:var(--ink-soft);border:1.5px solid var(--line);padding:6px 13px;border-radius:20px;cursor:pointer;transition:all .12s;white-space:nowrap;background:#fff}
+.ftab:hover{border-color:var(--line-hi)}
+.ftab.active{color:#fff;border-color:var(--ink);background:var(--ink)}
+
+/* ══════════ DEAL ROWS ══════════ */
+.deal-list{display:flex;flex-direction:column;gap:10px}
+.deal-row{display:grid;grid-template-columns:76px 1fr auto;align-items:stretch;background:#fff;border:1.5px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.deal-row:hover{border-color:var(--line-hi);box-shadow:0 2px 10px rgba(28,26,23,0.05)}
+.drow-thumb{width:76px;background:var(--cream);display:flex;align-items:center;justify-content:center;position:relative;flex-shrink:0}
+.drow-thumb img{width:100%;height:100%;object-fit:contain;padding:8px;position:absolute;inset:0}
+.drow-thumb .emoji-fb{font-size:24px;position:relative;z-index:1}
+.drow-content{padding:12px 16px;min-width:0}
+.drow-cat{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.drow-title{font-size:14px;font-weight:700;color:var(--ink);line-height:1.3;margin-bottom:6px}
+.drow-tags{display:flex;gap:6px;flex-wrap:wrap}
+.dtag{font-size:10.5px;font-weight:600;color:var(--muted);border:1px solid var(--line);padding:2px 7px;border-radius:4px}
+.dtag-code{color:var(--gold);border-color:#e8d5a3;background:#fdf8ec}
+.drow-price{padding:12px 18px;text-align:right;display:flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:4px;flex-shrink:0;border-left:1px solid var(--line)}
+.drow-new{font-size:17px;font-weight:800;color:var(--ink)}
+.drow-old{font-size:12px;color:var(--struck);text-decoration:line-through}
+.drow-save{font-size:11px;font-weight:700;color:var(--save);background:var(--save-bg);padding:2px 7px;border-radius:4px;white-space:nowrap}
+
+/* expand panel */
+.deal-expand{display:none;background:var(--cream);border:1.5px solid var(--line);border-top:none;border-radius:0 0 10px 10px;margin-top:-10px;padding:16px 18px 18px}
+.deal-expand.open{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:start}
+.expand-desc{font-size:13.5px;color:var(--ink-soft);line-height:1.65;margin-bottom:12px}
+.expand-meta{display:flex;flex-wrap:wrap;gap:7px}
+.expand-pill{font-size:11.5px;color:var(--ink-soft);background:#fff;border:1px solid var(--line);border-radius:5px;padding:4px 10px}
+.expand-pill .l{color:var(--muted);font-weight:600;margin-right:3px}
+.expand-cta{display:flex;flex-direction:column;gap:8px;flex-shrink:0}
+.expand-btn-main{background:var(--ink);color:#fff;border:none;border-radius:6px;padding:11px 22px;font-size:13.5px;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .12s}
+.expand-btn-main:hover{background:var(--ember)}
+.expand-btn-close{background:transparent;border:1px solid var(--line-hi);color:var(--muted);border-radius:6px;padding:9px 14px;font-size:11px;cursor:pointer;transition:all .12s;font-weight:600}
+.expand-btn-close:hover{color:var(--ink-soft);border-color:var(--ink-soft)}
+
+/* ══════════ TECHNIQUE ══════════ */
+.technique-card{background:#fff;border:1.5px solid var(--line-hi);border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(28,26,23,0.04)}
+.technique-img-wrap{height:200px;overflow:hidden;background:var(--cream)}
+.technique-img{width:100%;height:100%;object-fit:cover}
+.technique-body{padding:22px 24px 24px}
+.technique-badge{display:inline-block;font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);background:#fdf8ec;border:1px solid #e8d5a3;padding:3px 10px;border-radius:20px;margin-bottom:12px}
+.technique-title{font-size:18px;font-weight:800;color:var(--ink);margin-bottom:5px;line-height:1.3}
+.technique-byline{font-size:12.5px;color:var(--muted);margin-bottom:12px}
+.technique-byline strong{color:var(--ink-soft)}
+.technique-text{font-size:14px;color:var(--ink-soft);line-height:1.65;margin-bottom:16px}
+.tsteps{list-style:none;display:grid;gap:9px;margin-bottom:16px}
+.tstep{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start}
+.tstep-n{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;color:#fff;background:var(--ink);width:24px;height:24px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.tstep-t{font-size:13px;color:var(--ink-soft);line-height:1.6}
+.tstep-t strong{color:var(--ink)}
+.tip-box{background:#fdf8ec;border:1px solid #e8d5a3;border-radius:8px;padding:12px 15px;margin-bottom:18px}
+.tip-lbl{font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+.tip-txt{font-size:13px;color:var(--ink-soft);line-height:1.55}
+.gear-section{border-top:1px solid var(--line);padding-top:16px}
+.gear-lbl{font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.gear-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 13px;background:var(--cream);border:1px solid var(--line);border-radius:8px;margin-bottom:7px;transition:border-color .12s}
+.gear-row:last-child{margin-bottom:0}
+.gear-row:hover{border-color:var(--line-hi)}
+.gear-row-name{font-size:13px;font-weight:700;color:var(--ink)}
+.gear-row-price{font-size:12px;color:var(--muted)}
+.gear-row-price s{color:var(--struck)}
+.gear-row-price strong{color:var(--save)}
+.gear-row-cta{font-size:11px;font-weight:700;color:#fff;background:var(--ink);padding:5px 11px;border-radius:5px;white-space:nowrap;flex-shrink:0}
+
+/* ══════════ RECIPES PAGE ══════════ */
+.recipe-sort{display:flex;align-items:center;gap:7px;margin-bottom:18px;flex-wrap:wrap}
+.rsort-lbl{font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.rsort-btn{font-size:12.5px;font-weight:600;color:var(--ink-soft);border:1.5px solid var(--line);padding:6px 13px;border-radius:20px;cursor:pointer;transition:all .12s;background:#fff}
+.rsort-btn:hover{border-color:var(--line-hi)}
+.rsort-btn.active{color:#fff;border-color:var(--ink);background:var(--ink)}
+.recipe-list{display:flex;flex-direction:column;gap:12px}
+.recipe-card{background:#fff;border:1.5px solid var(--line-hi);border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(28,26,23,0.04);transition:box-shadow .15s}
+.recipe-card:hover{box-shadow:0 3px 12px rgba(28,26,23,0.06)}
+.recipe-card-row{display:grid;grid-template-columns:130px 1fr;min-height:120px}
+.recipe-thumb{background:var(--cream);overflow:hidden}
+.recipe-thumb img{width:100%;height:100%;object-fit:cover}
+.recipe-info{padding:14px 18px}
+.rbadge{display:inline-block;font-family:'Space Mono',monospace;font-size:9.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;border-radius:20px;margin-bottom:8px}
+.rbadge.recipe{color:#fff;background:var(--ember)}
+.rbadge.technique{color:var(--gold);background:#fdf8ec;border:1px solid #e8d5a3}
+.recipe-title{font-size:15px;font-weight:800;color:var(--ink);line-height:1.3;margin-bottom:5px}
+.recipe-desc{font-size:12.5px;color:var(--ink-soft);line-height:1.55;margin-bottom:10px}
+.recipe-footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.recipe-stats-txt{font-size:11.5px;color:var(--muted)}
+.upvote{display:flex;align-items:center;gap:5px;background:var(--cream);border:1.5px solid var(--line);border-radius:6px;padding:4px 11px;cursor:pointer;font-size:12.5px;font-weight:700;color:var(--ink-soft);transition:all .15s;margin-left:auto}
+.upvote:hover{border-color:var(--ember);color:var(--ember)}
+.upvote.voted{color:#fff;border-color:var(--ember);background:var(--ember)}
+.recipe-detail-panel{display:none;border-top:1px solid var(--line);padding:18px}
+.recipe-detail-panel.open{display:block}
+.rstat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.rstat{background:var(--cream);border:1px solid var(--line);border-radius:7px;padding:9px 6px;text-align:center}
+.rstat-v{font-size:14px;font-weight:800;color:var(--ink);display:block;margin-bottom:1px}
+.rstat-l{font-size:10.5px;color:var(--muted)}
+.rsteps{list-style:none;display:grid;gap:9px;margin-bottom:15px}
+.rstep{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start}
+.rstep-n{font-family:'Space Mono',monospace;font-size:11px;font-weight:700;color:#fff;background:var(--ink);width:24px;height:24px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.rstep-t{font-size:13px;color:var(--ink-soft);line-height:1.6}
+.rstep-t strong{color:var(--ink)}
+.read-more-btn{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--ember);border:1.5px solid #f0c4b3;padding:6px 13px;border-radius:20px;cursor:pointer;background:#fdf1ec;margin:0 18px 16px;transition:background .1s}
+.read-more-btn:hover{background:#fbe3d8}
+
+/* ══════════ SIDEBAR ══════════ */
+.sidebar{display:flex;flex-direction:column;gap:18px;position:sticky;top:calc(var(--nav-h) + 24px)}
+.widget{background:#fff;border:1.5px solid var(--line-hi);border-radius:10px;overflow:hidden;box-shadow:0 1px 3px rgba(28,26,23,0.04)}
+.widget-hd{padding:12px 16px;border-bottom:1px solid var(--line);font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ember)}
+.widget-body{padding:16px}
+.w-title{font-size:15px;font-weight:800;color:var(--ink);margin-bottom:5px}
+.w-desc{font-size:12.5px;color:var(--ink-soft);margin-bottom:14px;line-height:1.5}
+.sub-form{display:grid;gap:8px}
+.sub-form input{background:var(--cream);border:1.5px solid var(--line);border-radius:6px;padding:10px 12px;font-size:13px;color:var(--ink);outline:none;width:100%;transition:border-color .12s}
+.sub-form input:focus{border-color:var(--ember)}
+.sub-form button{width:100%;background:var(--ink);color:#fff;border:none;border-radius:6px;padding:11px;font-size:13px;font-weight:700;cursor:pointer;transition:background .12s}
+.sub-form button:hover{background:var(--ember)}
+.sub-note{font-size:11.5px;color:var(--muted);text-align:center;margin-top:8px}
+.sub-note b{color:var(--save)}
+.comm-btn{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;padding:11px;border-radius:6px;font-size:13px;font-weight:700;border:1.5px solid var(--line);cursor:pointer;transition:all .12s;margin-bottom:8px;background:#fff;color:var(--ink)}
+.comm-btn:last-child{margin-bottom:0}
+.comm-btn:hover{border-color:var(--ink-soft)}
+.comm-btn.email{background:var(--ink);color:#fff;border-color:var(--ink)}
+.comm-btn.email:hover{background:var(--ember);border-color:var(--ember)}
+.comm-subreddits{margin-top:12px;display:grid;gap:6px}
+.comm-subreddits a{font-size:12.5px;color:var(--muted);padding-left:14px;position:relative;transition:color .1s}
+.comm-subreddits a::before{content:'→';position:absolute;left:0;color:var(--ember)}
+.comm-subreddits a:hover{color:var(--ink-soft)}
+.sub-criteria{list-style:none;display:grid;gap:5px;margin-bottom:14px}
+.sub-criteria li{font-size:12px;color:var(--ink-soft);padding-left:15px;position:relative;line-height:1.4}
+.sub-criteria li::before{content:'✓';position:absolute;left:0;color:var(--save);font-weight:700}
+.sub-criteria li strong{color:var(--ink)}
+.mini-form{display:grid;gap:8px}
+.mini-form input,.mini-form select,.mini-form textarea{background:var(--cream);border:1.5px solid var(--line);border-radius:6px;padding:9px 11px;font-size:12.5px;color:var(--ink);outline:none;width:100%;-webkit-appearance:none;appearance:none}
+.mini-form input:focus,.mini-form select:focus,.mini-form textarea:focus{border-color:var(--ember)}
+.mini-form textarea{resize:vertical;min-height:58px}
+.sel-wrap{position:relative}
+.sel-wrap::after{content:'▾';position:absolute;right:10px;bottom:10px;color:var(--muted);pointer-events:none}
+.mini-form button{width:100%;background:transparent;border:1.5px solid var(--ink);color:var(--ink);border-radius:6px;padding:10px;font-size:12px;font-weight:700;cursor:pointer;transition:all .12s}
+.mini-form button:hover{background:var(--ink);color:#fff}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+
+/* ══════════ ADMIN ══════════ */
+.admin-panel{display:none;max-width:1080px;margin:0 auto;padding:0 28px 60px}
+.admin-panel.on{display:block}
+.admin-badge{background:#fdf8ec;border:1px solid #e8d5a3;border-radius:7px;padding:10px 15px;margin-bottom:16px;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.rp-card{background:#fff;border:1.5px solid var(--line-hi);border-radius:10px;overflow:hidden}
+.rp-header{background:#FF4500;padding:12px 18px;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-transform:uppercase}
+.rp-body{padding:22px}
+.rp-title{font-size:17px;font-weight:800;color:var(--ink);margin-bottom:8px}
+.rp-meta{font-size:11px;color:var(--muted);margin-bottom:16px;font-family:'Space Mono',monospace}
+.rp-text{font-size:13px;color:var(--ink-soft);line-height:1.8;white-space:pre-wrap}
+.copy-btn{margin-top:14px;display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--line-hi);color:var(--ink-soft);border-radius:6px;padding:8px 14px;font-size:12px;font-weight:600;cursor:pointer;transition:all .12s}
+.copy-btn.ok{color:var(--save);border-color:var(--save)}
+
+/* ══════════ FOOTER ══════════ */
+footer{background:var(--cream);border-top:1px solid var(--line);padding:40px 28px 44px}
+.footer-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:28px}
+.footer-logo-row{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.footer-logo-row img{width:32px;height:32px;border-radius:50%}
+.footer-tagline{font-size:12.5px;color:var(--muted);line-height:1.6;max-width:240px;margin-top:10px}
+.foot-col-title{font-family:'Space Mono',monospace;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ember);margin-bottom:13px}
+.foot-links{list-style:none;display:grid;gap:9px}
+.foot-links a{font-size:13.5px;color:var(--ink-soft);transition:color .1s}
+.foot-links a:hover{color:var(--ink)}
+.footer-bottom{max-width:1080px;margin:0 auto;padding-top:22px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);line-height:1.7}
+.footer-bottom a{color:var(--muted);text-decoration:underline}
+
+/* ══════════ RESPONSIVE ══════════ */
+@media(max-width:960px){.page{grid-template-columns:1fr}.sidebar{position:static;display:grid;grid-template-columns:1fr 1fr;gap:16px}}
+@media(max-width:640px){
+  .hero{padding:40px 18px 36px}
+  .hero-form{flex-direction:column}
+  .hero-form input,.hero-form button{width:100%}
+  .page{padding:32px 18px 56px}
+  .sidebar{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr;gap:26px}
+  .admin-panel{padding:0 18px 44px}
+  .epick-img-wrap{height:220px}
+  .rstat-row{grid-template-columns:1fr 1fr}
+  .recipe-card-row{grid-template-columns:90px 1fr}
+  .nav-items{display:none}
+  .deal-row{grid-template-columns:60px 1fr auto}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════ NAV ══════════ -->
+<nav class="topnav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo" onclick="showPage('deals');return false">
+      <img class="logo-mark" src="assets/logo-icon.png" alt="Outdoor Cooking Community">
+      <div class="logo-word">
+        <span class="logo-word-top">Daily Deals for the Grill</span>
+        <span class="logo-word-main">Outdoor Cooking <span class="accent">Community</span></span>
+      </div>
+    </a>
+
+    <div class="nav-items">
+      <span class="nav-item active" id="nav-deals" onclick="showPage('deals')">Deals</span>
+      <span class="nav-item" id="nav-recipes" onclick="showPage('recipes')">Recipes &amp; Techniques</span>
+    </div>
+
+    <a href="#hero-subscribe" class="nav-cta">Get Free Deals →</a>
+  </div>
+</nav>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" id="hero-subscribe">
+  <div class="hero-kicker">Daily Outdoor Cooking Deals</div>
+  <h1 class="hero-h1">Up to <em>75% off</em> grills,<br>smokers &amp; more — daily</h1>
+  <p class="hero-sub">The exact deals we send in our daily email — grills, pizza ovens, griddles, rubs, and premium meat, hand-picked.</p>
+  <div class="hero-form">
+    <input type="email" placeholder="your@email.com" id="hero-email">
+    <button onclick="handleSubscribe()">Get Daily Deals →</button>
+  </div>
+  <p class="hero-note">🔥 <b>Free forever.</b> No spam. Unsubscribe anytime.</p>
+</section>
+
+<!-- ══════════ MAIN BODY ══════════ -->
+<div class="page">
+  <div>
+
+    <!-- ─── DEALS (= today's email) ─── -->
+    <div id="pg-deals">
+
+      <div class="issue-hd">
+        <div class="issue-hd-left">
+          <span class="issue-label">Today's Email</span>
+          <span class="issue-date">Wednesday, June 25, 2026</span>
+        </div>
+        <span class="issue-num">Issue No. 001</span>
+      </div>
+
+      <div class="sec-lbl"><span class="sec-lbl-txt">⚡ Editor's Pick</span><div class="sec-lbl-line"></div></div>
+
+      <a href="https://www.bestbuy.com/product/traeger-grills-pro-575-pellet-grill-and-smoker-with-wifire-black/6448226/openbox" target="_blank" rel="noopener sponsored" class="epick">
+        <div class="epick-img-wrap">
+          <img class="epick-img" src="https://m.media-amazon.com/images/I/71jyRMq6-iL._AC_SL1500_.jpg" alt="Traeger Pro 575" onerror="this.src='https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6448/6448226_sd.jpg';this.onerror=null">
+        </div>
+        <div class="epick-body">
+          <div class="epick-badge">⚡ Best Deal Today</div>
+          <div class="epick-cat">Pellet Grills · Best Buy Open Box</div>
+          <div class="epick-title">Traeger Pro 575 Wood Pellet Grill &amp; Smoker — Open Box</div>
+          <div class="pricing-row"><span class="p-new">$279</span><span class="p-old">$499</span><span class="p-save">Save $220 · 56% off</span></div>
+          <div class="epick-desc">WiFIRE app control, 575 sq in cooking area, Super Smoke mode, D2 drivetrain. Grill, smoke, bake, roast, braise, and BBQ. Open box — full 3-year warranty intact.</div>
+          <div class="epick-pills">
+            <span class="pill"><span class="l">Code</span>None needed</span>
+            <span class="pill"><span class="l">Ship</span>Free</span>
+            <span class="pill"><span class="l">Warranty</span>3 years</span>
+          </div>
+          <div class="deal-cta-btn">Click Here For Deal →</div>
+        </div>
+      </a>
+
+      <div class="sec-lbl"><span class="sec-lbl-txt">🔥 Today's Deals</span><div class="sec-lbl-line"></div></div>
+
+      <div class="filter-tabs">
+        <span class="ftab active" onclick="filter('all',this)">All</span>
+        <span class="ftab" onclick="filter('pizza',this)">Pizza Ovens</span>
+        <span class="ftab" onclick="filter('griddles',this)">Griddles</span>
+        <span class="ftab" onclick="filter('thermo',this)">Thermometers</span>
+        <span class="ftab" onclick="filter('rubs',this)">Rubs</span>
+        <span class="ftab" onclick="filter('knives',this)">Knives</span>
+        <span class="ftab" onclick="filter('fuel',this)">Fuel</span>
+        <span class="ftab" onclick="filter('meat',this)">Meat</span>
+      </div>
+
+      <div class="deal-list" id="deal-list">
+
+        <div>
+          <div class="deal-row" data-cat="pizza" onclick="toggleDeal('d1',this)">
+            <div class="drow-thumb"><span class="emoji-fb">🍕</span><img src="https://m.media-amazon.com/images/I/71LE7HQZUBL._AC_SL1500_.jpg" alt="Ooni Karu 16" onerror="this.style.display='none'"></div>
+            <div class="drow-content"><div class="drow-cat">Pizza Ovens</div><div class="drow-title">Ooni Karu 16 Multi-Fuel Outdoor Pizza Oven</div><div class="drow-tags"><span class="dtag">Amazon</span><span class="dtag">Free Shipping</span></div></div>
+            <div class="drow-price"><span class="drow-new">$399</span><span class="drow-old">$599</span><span class="drow-save">−$200</span></div>
+          </div>
+          <div class="deal-expand" id="d1">
+            <div><div class="expand-desc">Wood, charcoal, or gas. Reaches 950°F in 15 minutes. Makes authentic Neapolitan pizza in 60 seconds.</div><div class="expand-meta"><span class="expand-pill"><span class="l">Code</span>None</span><span class="expand-pill"><span class="l">Ship</span>Free</span></div></div>
+            <div class="expand-cta"><a href="https://www.amazon.com/Ooni-Karu-Multi-Fuel-Outdoor-Pizza/dp/B095CJ5KSD" target="_blank" rel="noopener sponsored"><button class="expand-btn-main">Get Deal →</button></a><button class="expand-btn-close" onclick="closeDeal('d1',event)">Close</button></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="deal-row" data-cat="griddles" onclick="toggleDeal('d2',this)">
+            <div class="drow-thumb"><span class="emoji-fb">🫓</span><img src="https://m.media-amazon.com/images/I/81Q3i1lBZRL._AC_SL1500_.jpg" alt="Blackstone 36" onerror="this.style.display='none'"></div>
+            <div class="drow-content"><div class="drow-cat">Griddles</div><div class="drow-title">Blackstone 36" 4-Burner Outdoor Flat Top Griddle</div><div class="drow-tags"><span class="dtag">Amazon</span><span class="dtag">Prime</span></div></div>
+            <div class="drow-price"><span class="drow-new">$249</span><span class="drow-old">$399</span><span class="drow-save">−38%</span></div>
+          </div>
+          <div class="deal-expand" id="d2">
+            <div><div class="expand-desc">768 sq in of flat-top cooking surface. 4 independent heat zones. The standard for smash burgers, breakfast, and anything needing even direct heat.</div><div class="expand-meta"><span class="expand-pill"><span class="l">Code</span>None</span><span class="expand-pill"><span class="l">Ship</span>Prime Free</span></div></div>
+            <div class="expand-cta"><a href="https://www.amazon.com/Blackstone-Outdoor-Grill-Griddle-Station/dp/B00DYN0438" target="_blank" rel="noopener sponsored"><button class="expand-btn-main">Get Deal →</button></a><button class="expand-btn-close" onclick="closeDeal('d2',event)">Close</button></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="deal-row" data-cat="thermo" onclick="toggleDeal('d3',this)">
+            <div class="drow-thumb"><span class="emoji-fb">🌡️</span><img src="https://www.thermoworks.com/cdn/shop/products/SmokeX2-0001-Orange_1200x.jpg" alt="ThermoWorks Smoke X2" onerror="this.style.display='none'"></div>
+            <div class="drow-content"><div class="drow-cat">Thermometers</div><div class="drow-title">ThermoWorks Smoke X2 Long-Range Wireless Thermometer</div><div class="drow-tags"><span class="dtag">ThermoWorks</span><span class="dtag dtag-code">Code: SAVE20</span></div></div>
+            <div class="drow-price"><span class="drow-new">$89</span><span class="drow-old">$149</span><span class="drow-save">−$60</span></div>
+          </div>
+          <div class="deal-expand" id="d3">
+            <div><div class="expand-desc">1.24-mile RF range, dual probe, no Wi-Fi needed. Commercial-grade Pro-Series probes. The pit master standard for overnight cooks.</div><div class="expand-meta"><span class="expand-pill"><span class="l">Code</span>SAVE20</span><span class="expand-pill"><span class="l">Ship</span>Free</span></div></div>
+            <div class="expand-cta"><a href="https://www.thermoworks.com/smoke-x/" target="_blank" rel="noopener"><button class="expand-btn-main">Get Deal →</button></a><button class="expand-btn-close" onclick="closeDeal('d3',event)">Close</button></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="deal-row" data-cat="rubs" onclick="toggleDeal('d4',this)">
+            <div class="drow-thumb"><span class="emoji-fb">🧂</span><img src="https://m.media-amazon.com/images/I/71vX7BFCL9L._AC_SL1500_.jpg" alt="Killer Hogs" onerror="this.style.display='none'"></div>
+            <div class="drow-content"><div class="drow-cat">Rubs &amp; Spices</div><div class="drow-title">Killer Hogs The BBQ Rub — 16oz Value Size</div><div class="drow-tags"><span class="dtag">Amazon</span><span class="dtag">Prime</span></div></div>
+            <div class="drow-price"><span class="drow-new">$19</span><span class="drow-old">$35</span><span class="drow-save">−46%</span></div>
+          </div>
+          <div class="deal-expand" id="d4">
+            <div><div class="expand-desc">Malcolm Reed's competition-grade flagship rub. Rarely see the 16oz value size this low.</div><div class="expand-meta"><span class="expand-pill"><span class="l">Code</span>None</span><span class="expand-pill"><span class="l">Ship</span>Prime Free</span></div></div>
+            <div class="expand-cta"><a href="https://www.amazon.com/Killer-Hogs-Seasoning-Competition-Championship/dp/B00HKBFKRC" target="_blank" rel="noopener sponsored"><button class="expand-btn-main">Get Deal →</button></a><button class="expand-btn-close" onclick="closeDeal('d4',event)">Close</button></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="deal-row" data-cat="knives" onclick="toggleDeal('d5',this)">
+            <div class="drow-thumb"><span class="emoji-fb">🔪</span><img src="https://m.media-amazon.com/images/I/51CDWbI3v9L._AC_SL1500_.jpg" alt="Victorinox Knife" onerror="this.style.display='none'"></div>
+            <div class="drow-content"><div class="drow-cat">Knives &amp; Tools</div><div class="drow-title">Victorinox 12" Fibrox Pro Granton Slicing Knife</div><div class="drow-tags"><span class="dtag">Amazon</span><span class="dtag">Prime</span></div></div>
+            <div class="drow-price"><span class="drow-new">$42</span><span class="drow-old">$79</span><span class="drow-save">−47%</span></div>
+          </div>
+          <div class="deal-expand" id="d5">
+            <div><div class="expand-desc">Swiss-made, competition BBQ teams' standard slicing knife. Granton edge prevents sticking. Lifetime warranty.</div><div class="expand-meta"><span class="expand-pill"><span class="l">Code</span>None</span><span class="expand-pill"><span class="l">Ship</span>Prime Free</span></div></div>
+            <div class="expand-cta"><a href="https://www.amazon.com/Victorinox-Fibrox-Slicing-Granton-Dishwasher/dp/B0019TUKQW" target="_blank" rel="noopener sponsored"><button class="expand-btn-main">Get Deal →</button></a><button class="expand-btn-close" onclick="closeDeal('d5',event)">Close</button></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="deal-row" data-cat="rubs" onclick="toggleDeal('d6',this)">
+            <div class="drow-thumb"><span class="emoji-fb">🧂</span><img src="https://m.media-amazon.com/images/I/81KdMqBfqaL._AC_SL1500_.jpg" alt="Meat Church" onerror="this.style.display='none'"></div>
+            <div class="drow-content"><div class="drow-cat">Rubs &amp; Spices</div><div class="drow-title">Meat Church Holy Gospel All Purpose Rub — 2 Pack</div><div class="drow-tags"><span class="dtag">Amazon</span><span class="dtag">Prime</span></div></div>
+            <div class="drow-price"><span class="drow-new">$22</span><span class="drow-old">$38</span><span class="drow-save">−42%</span></div>
+          </div>
+          <div class="deal-expand" id="d6">
+            <div><div class="expand-desc">Matt Pittman's best-seller. Equal parts savory and sweet. Works on brisket, chicken, pork ribs, and vegetables.</div><div class="expand-meta"><span class="expand-pill"><span class="l">Code</span>None</span><span class="expand-pill"><span class="l">Ship</span>Prime Free</span></div></div>
+            <div class="expand-cta"><a href="https://www.amazon.com/Meat-Church-Holy-Gospel-Seasoning/dp/B01N5X9HDK" target="_blank" rel="noopener sponsored"><button class="expand-btn-main">Get Deal →</button></a><button class="expand-btn-close" onclick="closeDeal('d6',event)">Close</button></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="deal-row" data-cat="fuel" onclick="toggleDeal('d7',this)">
+            <div class="drow-thumb"><span class="emoji-fb">🪵</span><img src="https://m.media-amazon.com/images/I/71TM6IjDf4L._AC_SL1500_.jpg" alt="Bear Mountain" onerror="this.style.display='none'"></div>
+            <div class="drow-content"><div class="drow-cat">Fuel &amp; Pellets</div><div class="drow-title">Bear Mountain 100% Apple Wood BBQ Pellets — 20lb</div><div class="drow-tags"><span class="dtag">Amazon</span><span class="dtag">Prime</span></div></div>
+            <div class="drow-price"><span class="drow-new">$28</span><span class="drow-old">$45</span><span class="drow-save">−38%</span></div>
+          </div>
+          <div class="deal-expand" id="d7">
+            <div><div class="expand-desc">100% apple hardwood, no fillers. Clean burn. Pairs perfectly with pork, poultry, and fish.</div><div class="expand-meta"><span class="expand-pill"><span class="l">Code</span>None</span><span class="expand-pill"><span class="l">Ship</span>Prime Free</span></div></div>
+            <div class="expand-cta"><a href="https://www.amazon.com/Bear-Mountain-Premium-Hardwood-Smoking/dp/B07FTH8KQ5" target="_blank" rel="noopener sponsored"><button class="expand-btn-main">Get Deal →</button></a><button class="expand-btn-close" onclick="closeDeal('d7',event)">Close</button></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="deal-row" data-cat="meat" onclick="toggleDeal('d8',this)">
+            <div class="drow-thumb"><span class="emoji-fb">🥩</span><img src="https://www.snakeriverfarms.com/cdn/shop/products/american-wagyu-ground-beef-8oz-4-pack-795717.jpg" alt="SRF Wagyu" onerror="this.style.display='none'"></div>
+            <div class="drow-content"><div class="drow-cat">Premium Meat</div><div class="drow-title">Snake River Farms American Wagyu Ground Beef — 4 Pack</div><div class="drow-tags"><span class="dtag">SnakeRiverFarms</span><span class="dtag dtag-code">Code: FLAME10</span></div></div>
+            <div class="drow-price"><span class="drow-new">$79</span><span class="drow-old">$130</span><span class="drow-save">−39%</span></div>
+          </div>
+          <div class="deal-expand" id="d8">
+            <div><div class="expand-desc">BMS 6+ American Wagyu. Rich marbling at 80/20 creates a crust that regular beef physically cannot.</div><div class="expand-meta"><span class="expand-pill"><span class="l">Code</span>FLAME10</span><span class="expand-pill"><span class="l">Ship</span>Varies</span></div></div>
+            <div class="expand-cta"><a href="https://www.snakeriverfarms.com/collections/ground-beef" target="_blank" rel="noopener"><button class="expand-btn-main">Get Deal →</button></a><button class="expand-btn-close" onclick="closeDeal('d8',event)">Close</button></div>
+          </div>
+        </div>
+
+      </div><!-- /deal-list -->
+
+      <div class="sec-lbl"><span class="sec-lbl-txt">🍔 Technique of the Week</span><div class="sec-lbl-line"></div></div>
+
+      <div class="technique-card">
+        <div class="technique-img-wrap"><img class="technique-img" src="https://www.madbackyard.com/wp-content/uploads/2022/05/Smash-Burgers-on-a-Blackstone-Griddle-Featured.jpg" alt="Smash burgers" onerror="this.style.display='none'"></div>
+        <div class="technique-body">
+          <span class="technique-badge">Technique</span>
+          <div class="technique-title">The Blackstone Smash Burger — Done Right</div>
+          <div class="technique-byline">Pairs with today's <strong>Blackstone 36" + SRF Wagyu</strong></div>
+          <p class="technique-text">Most people get one thing wrong: they don't smash fast enough. The crust forms in the first 30 seconds of contact.</p>
+          <ol class="tsteps">
+            <li class="tstep"><span class="tstep-n">1</span><div class="tstep-t"><strong>Preheat hard</strong> — 10–12 min on high until 500–550°F.</div></li>
+            <li class="tstep"><span class="tstep-n">2</span><div class="tstep-t"><strong>Loose 3oz balls</strong> — don't pack. Overworked beef gets tough.</div></li>
+            <li class="tstep"><span class="tstep-n">3</span><div class="tstep-t"><strong>Smash hard in 5 seconds</strong> — parchment, press firm for 10 sec, ¼ inch thick.</div></li>
+            <li class="tstep"><span class="tstep-n">4</span><div class="tstep-t"><strong>Season raw side immediately</strong> after smashing.</div></li>
+            <li class="tstep"><span class="tstep-n">5</span><div class="tstep-t"><strong>Flip once, cheese, dome</strong> 30 sec to melt.</div></li>
+            <li class="tstep"><span class="tstep-n">6</span><div class="tstep-t"><strong>Toast bun in the beef fat</strong> — 30–45 sec cut-side down.</div></li>
+          </ol>
+          <div class="tip-box"><div class="tip-lbl">⚡ Pro Tip</div><div class="tip-txt">Two 3oz smashed patties beats one 6oz every time — more crust, more Maillard.</div></div>
+          <div class="gear-section">
+            <div class="gear-lbl">Gear used — on sale today</div>
+            <a href="https://www.amazon.com/Blackstone-Outdoor-Grill-Griddle-Station/dp/B00DYN0438" target="_blank" rel="noopener sponsored" class="gear-row">
+              <div><div class="gear-row-name">Blackstone 36" Flat Top Griddle</div><div class="gear-row-price"><s>$399</s> → <strong>$249</strong></div></div>
+              <span class="gear-row-cta">Get Deal →</span>
+            </a>
+            <a href="https://www.snakeriverfarms.com/collections/ground-beef" target="_blank" rel="noopener" class="gear-row">
+              <div><div class="gear-row-name">SRF Wagyu Ground Beef</div><div class="gear-row-price"><s>$130</s> → <strong>$79</strong></div></div>
+              <span class="gear-row-cta">Get Deal →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /pg-deals -->
+
+    <!-- ─── RECIPES PAGE ─── -->
+    <div id="pg-recipes" style="display:none">
+      <div class="sec-lbl" style="margin-top:0"><span class="sec-lbl-txt">📖 Recipes &amp; Techniques</span><div class="sec-lbl-line"></div></div>
+
+      <div class="recipe-sort">
+        <span class="rsort-lbl">Sort:</span>
+        <button class="rsort-btn active" onclick="sortR('newest',this)">Newest</button>
+        <button class="rsort-btn" onclick="sortR('votes',this)">Most Useful</button>
+        <button class="rsort-btn" onclick="sortR('technique',this)">Techniques</button>
+        <button class="rsort-btn" onclick="sortR('recipe',this)">Recipes</button>
+      </div>
+
+      <div class="recipe-list" id="recipe-list">
+        <div class="recipe-card" data-votes="47" data-type="technique" data-date="2026-06-25">
+          <div class="recipe-card-row">
+            <div class="recipe-thumb"><img src="https://www.madbackyard.com/wp-content/uploads/2022/05/Smash-Burgers-on-a-Blackstone-Griddle-Featured.jpg" alt="Smash Burger" onerror="this.style.display='none'"></div>
+            <div class="recipe-info">
+              <span class="rbadge technique">Technique</span>
+              <div class="recipe-title">The Blackstone Smash Burger — Done Right</div>
+              <div class="recipe-desc">Smash fast, smash hard. The crust forms in the first 30 seconds of contact.</div>
+              <div class="recipe-footer"><span class="recipe-stats-txt">🌡️ 550°F · ⏱ 20 min · 🍔 Serves 4</span><button class="upvote" onclick="vote(this,'r1')" data-id="r1"><span>▲</span><span class="ct">47</span></button></div>
+            </div>
+          </div>
+          <div class="recipe-detail-panel" id="rp-r1">
+            <div class="rstat-row"><div class="rstat"><span class="rstat-v">80/20</span><span class="rstat-l">Beef ratio</span></div><div class="rstat"><span class="rstat-v">550°F</span><span class="rstat-l">Temp</span></div><div class="rstat"><span class="rstat-v">3oz</span><span class="rstat-l">Ball weight</span></div><div class="rstat"><span class="rstat-v">~90s</span><span class="rstat-l">Per side</span></div></div>
+            <ol class="rsteps">
+              <li class="rstep"><span class="rstep-n">1</span><div class="rstep-t"><strong>Preheat 10–12 min on high</strong> until 500–550°F.</div></li>
+              <li class="rstep"><span class="rstep-n">2</span><div class="rstep-t"><strong>Loose 3oz balls</strong> — don't pack.</div></li>
+              <li class="rstep"><span class="rstep-n">3</span><div class="rstep-t"><strong>Smash within 5 seconds.</strong> Parchment, press 10 sec, ¼ inch thick.</div></li>
+              <li class="rstep"><span class="rstep-n">4</span><div class="rstep-t"><strong>Season immediately</strong> — salt + pepper on raw top.</div></li>
+              <li class="rstep"><span class="rstep-n">5</span><div class="rstep-t"><strong>Flip once,</strong> cheese, dome 30 sec.</div></li>
+              <li class="rstep"><span class="rstep-n">6</span><div class="rstep-t"><strong>Toast bun in beef fat,</strong> 30–45 sec. Build immediately.</div></li>
+            </ol>
+          </div>
+          <button class="read-more-btn" onclick="toggleRecipe('rp-r1',this)">Read More ↓</button>
+        </div>
+
+        <div class="recipe-card" data-votes="38" data-type="recipe" data-date="2026-06-24">
+          <div class="recipe-card-row">
+            <div class="recipe-thumb"><img src="https://hips.hearstapps.com/hmg-prod/images/smoked-brisket-lead-6531e1e8c5fc5.jpg" alt="Brisket" onerror="this.style.display='none'"></div>
+            <div class="recipe-info">
+              <span class="rbadge recipe">Recipe</span>
+              <div class="recipe-title">Texas-Style Smoked Brisket on the Pellet Grill</div>
+              <div class="recipe-desc">Salt, pepper, smoke, time. Full low-and-slow method for a 12–14lb packer.</div>
+              <div class="recipe-footer"><span class="recipe-stats-txt">🌡️ 225°F · ⏱ 12–14 hrs · 🥩 Serves 12</span><button class="upvote" onclick="vote(this,'r2')" data-id="r2"><span>▲</span><span class="ct">38</span></button></div>
+            </div>
+          </div>
+          <div class="recipe-detail-panel" id="rp-r2">
+            <div class="rstat-row"><div class="rstat"><span class="rstat-v">225°F</span><span class="rstat-l">Cook temp</span></div><div class="rstat"><span class="rstat-v">203°F</span><span class="rstat-l">Pull temp</span></div><div class="rstat"><span class="rstat-v">S+P</span><span class="rstat-l">Seasoning</span></div><div class="rstat"><span class="rstat-v">12–14h</span><span class="rstat-l">Total time</span></div></div>
+            <ol class="rsteps">
+              <li class="rstep"><span class="rstep-n">1</span><div class="rstep-t"><strong>Trim to ¼ inch fat cap.</strong></div></li>
+              <li class="rstep"><span class="rstep-n">2</span><div class="rstep-t"><strong>Season: equal parts salt + pepper.</strong> Rest overnight uncovered.</div></li>
+              <li class="rstep"><span class="rstep-n">3</span><div class="rstep-t"><strong>Smoke at 225°F</strong> fat-side down until 165–170°F internal (6–8 hrs).</div></li>
+              <li class="rstep"><span class="rstep-n">4</span><div class="rstep-t"><strong>Wrap in butcher paper.</strong> Return to smoker.</div></li>
+              <li class="rstep"><span class="rstep-n">5</span><div class="rstep-t"><strong>Pull at 203°F.</strong> Rest 2 hours minimum.</div></li>
+              <li class="rstep"><span class="rstep-n">6</span><div class="rstep-t"><strong>Slice against the grain.</strong></div></li>
+            </ol>
+          </div>
+          <button class="read-more-btn" onclick="toggleRecipe('rp-r2',this)">Read More ↓</button>
+        </div>
+
+        <div class="recipe-card" data-votes="29" data-type="technique" data-date="2026-06-22">
+          <div class="recipe-card-row">
+            <div class="recipe-thumb"><img src="https://ooni.com/cdn/shop/articles/20220211142531-margherita-9920.jpg" alt="Pizza" onerror="this.style.display='none'"></div>
+            <div class="recipe-info">
+              <span class="rbadge technique">Technique</span>
+              <div class="recipe-title">Neapolitan Dough for the Ooni Karu</div>
+              <div class="recipe-desc">65% hydration, 24-hour cold ferment. Survives 950°F without burning in 60 seconds.</div>
+              <div class="recipe-footer"><span class="recipe-stats-txt">🌡️ 950°F · ⏱ 24 hr · 🍕 Makes 4</span><button class="upvote" onclick="vote(this,'r3')" data-id="r3"><span>▲</span><span class="ct">29</span></button></div>
+            </div>
+          </div>
+          <div class="recipe-detail-panel" id="rp-r3">
+            <ol class="rsteps">
+              <li class="rstep"><span class="rstep-n">1</span><div class="rstep-t"><strong>Mix:</strong> 500g 00 flour, 325ml water, 10g salt, 2g yeast.</div></li>
+              <li class="rstep"><span class="rstep-n">2</span><div class="rstep-t"><strong>Knead 10 min</strong> until smooth.</div></li>
+              <li class="rstep"><span class="rstep-n">3</span><div class="rstep-t"><strong>Ball, refrigerate 24 hrs.</strong></div></li>
+              <li class="rstep"><span class="rstep-n">4</span><div class="rstep-t"><strong>Remove 2 hrs before baking.</strong></div></li>
+              <li class="rstep"><span class="rstep-n">5</span><div class="rstep-t"><strong>Stretch by hand,</strong> target 12 inches.</div></li>
+              <li class="rstep"><span class="rstep-n">6</span><div class="rstep-t"><strong>Bake at 950°F,</strong> turn every 15–20 sec.</div></li>
+            </ol>
+          </div>
+          <button class="read-more-btn" onclick="toggleRecipe('rp-r3',this)">Read More ↓</button>
+        </div>
+      </div>
+    </div><!-- /pg-recipes -->
+
+  </div><!-- /main col -->
+
+  <!-- ══════════ SIDEBAR ══════════ -->
+  <aside class="sidebar">
+    <div class="widget">
+      <div class="widget-hd">📧 Get Daily Deals Free</div>
+      <div class="widget-body">
+        <div class="w-title">Never miss a deal</div>
+        <div class="w-desc">One email a day. Up to 75% off. Free forever.</div>
+        <div class="sub-form">
+          <input type="email" placeholder="your@email.com" id="sb-email">
+          <input type="text" placeholder="First name (optional)">
+          <button onclick="handleSubscribe()">Subscribe Free →</button>
+        </div>
+        <div class="sub-note">Join <b>1,000+ outdoor cooks</b> subscribed</div>
+      </div>
+    </div>
+
+    <div class="widget">
+      <div class="widget-hd">🤙 Join the Community</div>
+      <div class="widget-body">
+        <button onclick="handleSubscribe()" class="comm-btn email">Subscribe to Email</button>
+        <a href="https://www.reddit.com/r/OutdoorCookingCommunity/" target="_blank" class="comm-btn">r/OutdoorCookingCommunity</a>
+        <a href="https://www.instagram.com/outdoorcookingcommunity/" target="_blank" class="comm-btn">Follow on Instagram</a>
+        <a href="https://x.com/OutdoorCookingCo" target="_blank" class="comm-btn">Follow on X</a>
+        <div class="comm-subreddits">
+          <a href="https://www.reddit.com/r/BBQ/" target="_blank">r/BBQ</a>
+          <a href="https://www.reddit.com/r/smoking/" target="_blank">r/smoking</a>
+          <a href="https://www.reddit.com/r/pelletgrills/" target="_blank">r/pelletgrills</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="widget">
+      <div class="widget-hd">📬 Submit a Deal</div>
+      <div class="widget-body">
+        <ul class="sub-criteria">
+          <li><strong>In stock</strong> at a reputable retailer</li>
+          <li><strong>Outdoor cooking</strong> only</li>
+          <li><strong>Real brands</strong> — no MLM</li>
+        </ul>
+        <div class="mini-form">
+          <input type="text" placeholder="Product name">
+          <div class="grid-2"><input type="text" placeholder="Sale price"><input type="text" placeholder="MSRP"></div>
+          <div class="sel-wrap"><select><option value="" disabled selected>Category…</option><option>Pellet Grills &amp; Smokers</option><option>Gas Grills</option><option>Pizza Ovens</option><option>Griddles</option><option>Thermometers</option><option>Rubs &amp; Sauces</option><option>Knives &amp; Tools</option><option>Fuel &amp; Wood</option><option>Premium Meat</option></select></div>
+          <input type="url" placeholder="Deal URL">
+          <input type="text" placeholder="Promo code (if any)">
+          <button>Submit →</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<!-- ══════════ ADMIN ══════════ -->
+<div class="admin-panel" id="admin-rp">
+  <div class="admin-badge">🔒 Admin — Reddit Post Template (not user-facing)</div>
+  <div class="rp-card">
+    <div class="rp-header">r/OutdoorCookingCommunity · r/BBQ · r/smoking · r/pelletgrills</div>
+    <div class="rp-body">
+      <div class="rp-title">🔥 Outdoor Cooking Community — Jun 25, 2026 | Traeger Pro 575 56% off + 7 more</div>
+      <div class="rp-meta">u/Grill-n-Pizza · Flair: Deals</div>
+      <div class="rp-text" id="rp-text">Daily outdoor cooking deals — sharing today's finds. All in-stock, reputable retailers only.
+
+⚡ EDITOR'S PICK: Traeger Pro 575 Open Box — ~~$499~~ $279 | Best Buy | [link]
+
+🔥 TODAY'S DEALS
+🍕 Ooni Karu 16 — ~~$599~~ $399 | Amazon | [link]
+🫓 Blackstone 36" — ~~$399~~ $249 | Amazon | [link]
+🌡️ ThermoWorks Smoke X2 — ~~$149~~ $89 | Code SAVE20 | [link]
+🧂 Killer Hogs Rub — ~~$35~~ $19 | Amazon | [link]
+🥩 SRF Wagyu 4-Pack — ~~$130~~ $79 | Code FLAME10 | [link]
+
+Affiliate links. 📧 outdoorcookingcommunity.com | 𝕏 @OutdoorCookingCo</div>
+      <button class="copy-btn" id="cp-btn" onclick="copyPost()">📋 Copy</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-logo-row">
+        <img src="assets/logo-icon.png" alt="Outdoor Cooking Community">
+        <div>
+          <div class="logo-word-top">Daily Deals for the Grill</div>
+          <div class="logo-word-main">Outdoor Cooking <span class="accent">Community</span></div>
+        </div>
+      </div>
+      <p class="footer-tagline">The best deals for outdoor cooking obsessives. Hand-picked daily. Up to 75% off.</p>
+    </div>
+    <div>
+      <div class="foot-col-title">Categories</div>
+      <ul class="foot-links"><li><a href="#">Grills &amp; Smokers</a></li><li><a href="#">Pizza Ovens</a></li><li><a href="#">Griddles</a></li><li><a href="#">Rubs &amp; Spices</a></li><li><a href="#">Premium Meat</a></li></ul>
+    </div>
+    <div>
+      <div class="foot-col-title">Links</div>
+      <ul class="foot-links"><li><a href="#">Archive</a></li><li><a href="#hero-subscribe">Subscribe</a></li><li><a href="#">Submit a Deal</a></li><li><a href="https://www.reddit.com/r/OutdoorCookingCommunity/" target="_blank">Reddit</a></li><li><a href="https://www.instagram.com/outdoorcookingcommunity/" target="_blank">Instagram</a></li><li><a href="https://x.com/OutdoorCookingCo" target="_blank">X / Twitter</a></li><li><a href="mailto:hello@outdoorcookingcommunity.com">Contact</a></li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Outdoor Cooking Community. Amazon Associates and other affiliate programs participant. We earn a small commission on purchases through our links — at no extra cost to you. <a href="#">Privacy</a> · <a href="#">Terms</a></div>
+</footer>
+
+<script>
+function showPage(p){document.getElementById('pg-deals').style.display=p==='deals'?'':'none';document.getElementById('pg-recipes').style.display=p==='recipes'?'':'none';document.getElementById('nav-deals').classList.toggle('active',p==='deals');document.getElementById('nav-recipes').classList.toggle('active',p==='recipes');}
+function filter(cat,el){document.querySelectorAll('.ftab').forEach(t=>t.classList.remove('active'));el.classList.add('active');document.querySelectorAll('#deal-list > div').forEach(w=>{const row=w.querySelector('.deal-row');w.style.display=(cat==='all'||row.dataset.cat===cat)?'':'none';});}
+function toggleDeal(id,row){const panel=document.getElementById(id);const isOpen=panel.classList.contains('open');document.querySelectorAll('.deal-expand.open').forEach(p=>p.classList.remove('open'));if(!isOpen)panel.classList.add('open');}
+function closeDeal(id,e){e.stopPropagation();document.getElementById(id).classList.remove('open');}
+function toggleRecipe(id,btn){const el=document.getElementById(id);const open=el.classList.toggle('open');btn.textContent=open?'Show Less ↑':'Read More ↓';}
+function sortR(by,btn){document.querySelectorAll('.rsort-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const list=document.getElementById('recipe-list');const cards=[...list.querySelectorAll('.recipe-card')];cards.sort((a,b)=>{if(by==='votes')return +b.dataset.votes-+a.dataset.votes;if(by==='newest')return new Date(b.dataset.date)-new Date(a.dataset.date);if(by==='technique')return a.dataset.type==='technique'?-1:1;if(by==='recipe')return a.dataset.type==='recipe'?-1:1;return 0;});cards.forEach(c=>list.appendChild(c));}
+const voted=new Set(JSON.parse(localStorage.getItem('occ_v3_votes')||'[]'));
+function vote(btn,id){event.stopPropagation();const ct=btn.querySelector('.ct');let n=+ct.textContent;if(voted.has(id)){voted.delete(id);btn.classList.remove('voted');ct.textContent=n-1;}else{voted.add(id);btn.classList.add('voted');ct.textContent=n+1;}localStorage.setItem('occ_v3_votes',JSON.stringify([...voted]));const active=document.querySelector('.rsort-btn.active');if(active?.getAttribute('onclick')?.includes('votes'))sortR('votes',active);}
+document.querySelectorAll('.upvote').forEach(b=>{if(voted.has(b.dataset.id))b.classList.add('voted');});
+function handleSubscribe(){const e=document.getElementById('hero-email')||document.getElementById('sb-email');const v=e?e.value.trim():'';if(!v||!v.includes('@')){alert('Please enter a valid email.');return;}alert('🔥 You\'re on the list!\n\nDeals start tomorrow morning.\n\n(Connect beehiiv here to activate real signups.)');if(e)e.value='';}
+function toggleAdmin(){document.getElementById('admin-rp').classList.toggle('on');}
+document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.shiftKey&&e.key==='A')toggleAdmin();});
+if(location.search.includes('admin'))toggleAdmin();
+function copyPost(){navigator.clipboard.writeText(document.getElementById('rp-text').innerText).then(()=>{const b=document.getElementById('cp-btn');b.textContent='✓ Copied';b.classList.add('ok');setTimeout(()=>{b.textContent='📋 Copy';b.classList.remove('ok');},2500);});}
+</script>
+</body>
+</html>
