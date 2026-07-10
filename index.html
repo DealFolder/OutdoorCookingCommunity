@@ -283,6 +283,7 @@ footer{background:var(--cream);border-top:1px solid var(--line);padding:40px 28p
   .deal-row{grid-template-columns:60px 1fr auto}
 }
 </style>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
 </head>
 <body>
 
@@ -312,8 +313,7 @@ footer{background:var(--cream);border-top:1px solid var(--line);padding:40px 28p
   <h1 class="hero-h1">Up to <em>75% off</em> grills,<br>smokers &amp; more — daily</h1>
   <p class="hero-sub">The exact deals we send in our daily email — grills, pizza ovens, griddles, rubs, and premium meat, hand-picked.</p>
   <div class="hero-form">
-    <input type="email" placeholder="your@email.com" id="hero-email">
-    <button onclick="handleSubscribe()">Get Daily Deals →</button>
+    <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="a8e27231-84a3-4eed-b8bc-1c91fd53672f"></script>
   </div>
   <p class="hero-note">🔥 <b>Free forever.</b> No spam. Unsubscribe anytime.</p>
 </section>
@@ -597,9 +597,7 @@ footer{background:var(--cream);border-top:1px solid var(--line);padding:40px 28p
         <div class="w-title">Never miss a deal</div>
         <div class="w-desc">One email a day. Up to 75% off. Free forever.</div>
         <div class="sub-form">
-          <input type="email" placeholder="your@email.com" id="sb-email">
-          <input type="text" placeholder="First name (optional)">
-          <button onclick="handleSubscribe()">Subscribe Free →</button>
+          <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="a8e27231-84a3-4eed-b8bc-1c91fd53672f"></script>
         </div>
         <div class="sub-note">Join <b>1,000+ outdoor cooks</b> subscribed</div>
       </div>
@@ -608,7 +606,7 @@ footer{background:var(--cream);border-top:1px solid var(--line);padding:40px 28p
     <div class="widget">
       <div class="widget-hd">🤙 Join the Community</div>
       <div class="widget-body">
-        <button onclick="handleSubscribe()" class="comm-btn email">Subscribe to Email</button>
+        <a href="#hero-subscribe" class="comm-btn email">Subscribe to Email</a>
         <a href="https://www.reddit.com/r/OutdoorCookingCommunity/" target="_blank" class="comm-btn">r/OutdoorCookingCommunity</a>
         <a href="https://www.instagram.com/outdoorcookingcommunity/" target="_blank" class="comm-btn">Follow on Instagram</a>
         <a href="https://x.com/OutdoorCookingCo" target="_blank" class="comm-btn">Follow on X</a>
@@ -701,7 +699,6 @@ function sortR(by,btn){document.querySelectorAll('.rsort-btn').forEach(b=>b.clas
 const voted=new Set(JSON.parse(localStorage.getItem('occ_v3_votes')||'[]'));
 function vote(btn,id){event.stopPropagation();const ct=btn.querySelector('.ct');let n=+ct.textContent;if(voted.has(id)){voted.delete(id);btn.classList.remove('voted');ct.textContent=n-1;}else{voted.add(id);btn.classList.add('voted');ct.textContent=n+1;}localStorage.setItem('occ_v3_votes',JSON.stringify([...voted]));const active=document.querySelector('.rsort-btn.active');if(active?.getAttribute('onclick')?.includes('votes'))sortR('votes',active);}
 document.querySelectorAll('.upvote').forEach(b=>{if(voted.has(b.dataset.id))b.classList.add('voted');});
-function handleSubscribe(){const e=document.getElementById('hero-email')||document.getElementById('sb-email');const v=e?e.value.trim():'';if(!v||!v.includes('@')){alert('Please enter a valid email.');return;}alert('🔥 You\'re on the list!\n\nDeals start tomorrow morning.\n\n(Connect beehiiv here to activate real signups.)');if(e)e.value='';}
 function toggleAdmin(){document.getElementById('admin-rp').classList.toggle('on');}
 document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.shiftKey&&e.key==='A')toggleAdmin();});
 if(location.search.includes('admin'))toggleAdmin();
